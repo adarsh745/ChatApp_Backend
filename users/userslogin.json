@@ -1,0 +1,109 @@
+// current login
+{
+    "_id": "68919b13ee4e3c2b4a713759",
+    "fullname": "vinay",
+    "email": "vinay@001",
+    "profilePic": "abhi.png"
+}
+
+//logins 
+{
+    "email":"abhi@001",
+    "fullname":"abhi",
+    "password":"123456",
+    "profilePic":"abhi.png"
+}
+{
+    "email":"vinay@001",
+    "fullname":"vinay",
+    "password":"123457",
+    "profilePic":"abhi.png"
+}
+{
+    "email":"charan@001",
+    "fullname":"charan",
+    "password":"123488",
+    "profilePic":"charan.png"
+}
+{
+    "email":"chandu@001",
+    "fullname":"chandu",
+    "password":"123459",
+    "profilePic":"chandu.png"
+}
+{
+    "email":"uday@001",
+    "fullname":"uday",
+    "password":"123458",
+    "profilePic":"uday.png"
+}
+
+{
+    "email":"akhil@001",
+    "fullname":"akhil",
+    "password":"123458",
+    "profilePic":"akhil.png"
+}
+
+
+//users details in database 
+
+
+
+    {
+        "_id": "68777e07addaaac09e5e1cdc",
+        "email": "adarshjanjirala@gmail.com",
+        "fullname": "janjirala adarsh",
+        "profilePic": "proopfdmpo",
+        "__v": 0
+    },
+    {
+        "_id": "68778345dde4820e004eb0d5",
+        "email": "adarshjanjiraa@gmail.com",
+        "fullname": "janjirala adarsh",
+        "profilePic": "proopfdmpo",
+        "__v": 0
+    },
+    {
+        "_id": "688123df8aafc7d3d3c4b75c",
+        "email": "janjiralaadarsh@gmail.com",
+        "fullname": "janjirala adarsh",
+        "profilePic": " ajdj",
+        "__v": 0
+    },
+    {
+        "_id": "68919a3bee4e3c2b4a713752",
+        "email": "abhi@001",
+        "fullname": "abhi",
+        "profilePic": "abhi.png",
+        "createdAt": "2025-08-05T05:44:27.989Z",
+        "updatedAt": "2025-08-05T05:44:27.989Z",
+        "__v": 0
+    },
+    {
+        "_id": "68919bbbcc97491ac4422654",
+        "email": "akhil@001",
+        "fullname": "akhil",
+        "profilePic": "akhil.png",
+        "createdAt": "2025-08-05T05:50:51.590Z",
+        "updatedAt": "2025-08-05T05:50:51.590Z",
+        "__v": 0
+    },
+    {
+        "_id": "68919bdccc97491ac4422657",
+        "email": "uday@001",
+        "fullname": "uday",
+        "profilePic": "uday.png",
+        "createdAt": "2025-08-05T05:51:24.959Z",
+        "updatedAt": "2025-08-05T05:51:24.959Z",
+        "__v": 0
+    },
+    {
+        "_id": "68919c18cc97491ac442265a",
+        "email": "chandu@001",
+        "fullname": "chandu",
+        "profilePic": "chandu.png",
+        "createdAt": "2025-08-05T05:52:24.647Z",
+        "updatedAt": "2025-08-05T05:52:24.647Z",
+        "__v": 0
+    }
